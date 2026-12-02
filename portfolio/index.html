@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Matias Aramon's portfolio, courses, and certificates."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="Emailscript.js" defer></script>
+    <title>Matias Portifolio</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="page-shell" id="top">
+      <header class="site-header">
+        <a class="site-name" href="#top">Matias Aramon</a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="#about">About me</a>
+          <a href="#courses">Courses</a>
+          <a href="#certificates">Certificates</a>
+        </nav>
+      </header>
+
+      <main id="main">
+        <section class="intro-panel" aria-labelledby="intro-title">
+          <div>
+            <p class="eyebrow"><------------------------------></p>
+            <h1 id="intro-title">Matias Aramon</h1>
+            <p class="role">Front-end developer · 3D artist</p>
+          </div>
+          <div class="intro-contact">
+            <p class="email-contact">
+              <span>Contact Email:</span>
+              <button
+                class="email-copy-button"
+                type="button"
+                data-copy-email="matias3amon@gmail.com"
+                aria-describedby="email-copy-status"
+              >
+                matias3amon@gmail.com
+              </button>
+            </p>
+            <span
+              class="copy-status"
+              id="email-copy-status"
+              role="status"
+              aria-live="polite"
+            ></span>
+          </div>
+        </section>
+
+        <section class="content-panel" id="about" aria-labelledby="about-title">
+          <img
+            class="section-rule"
+            src="content/img/line middle.png"
+            width="400"
+            height="200"
+            alt=""
+          />
+          <div class="section-heading">
+            <span class="section-number">01</span>
+            <h2 id="about-title">About me</h2>
+          </div>
+          <div class="about-grid">
+            <p class="section-copy">
+              I'm a Front-end developer with some back-end project experience.
+              I'm self-taught in SQL at an intermediate level. Outside of web
+              development, I enjoy 3D modeling and generative art using P5.js.
+            </p>
+            <p class="section-copy">
+              I enjoy experimenting with different technologies, even when they
+              have nothing to do with each other. One day I'm building a
+              website, the next I'm messing around with shaders, 3D models or
+              generative art. I don't really like limiting myself to a single
+              field. There's just too much interesting stuff out there to
+              explore.
+            </p>
+          </div>
+        </section>
+
+        <section
+          class="content-panel"
+          id="courses"
+          aria-labelledby="courses-title"
+        >
+          <img
+            class="section-rule"
+            src="content/img/line middle.png"
+            width="4000"
+            height="200"
+            alt="Decorative line separating sections"
+          />
+          <div class="section-heading">
+            <span class="section-number">02</span>
+            <h2 id="courses-title">Courses</h2>
+          </div>
+          <div class="course-grid">
+            <article class="course-card">
+              <div>
+                <h3>Algorithms and programming logic</h3>
+                <p>Udemy · Nelio Alves · 31 hours</p>
+              </div>
+              <span class="course-status">Completed</span>
+            </article>
+            <article class="course-card">
+              <div>
+                <h3>Build Responsive Real-World Websites with HTML and CSS</h3>
+                <p>Udemy · Jonas Schmedtmann · 37.5 hours</p>
+              </div>
+              <span class="course-status">Completed</span>
+            </article>
+            <article class="course-card current-course">
+              <div>
+                <h3>Software development</h3>
+                <p>ETEC · Current studies</p>
+              </div>
+              <span class="course-status">In progress</span>
+            </article>
+          </div>
+        </section>
+
+        <section
+          class="content-panel certificates-panel"
+          id="certificates"
+          aria-labelledby="certificates-title"
+        >
+          <img
+            class="section-rule"
+            src="content/img/line middle.png"
+            width="4000"
+            height="200"
+            alt="Decorative line separating sections"
+          />
+          <div class="section-heading">
+            <span class="section-number">03</span>
+            <h2 id="certificates-title">Certificates</h2>
+          </div>
+          <div class="certificate-grid">
+            <article class="certificate-card">
+              <button
+                class="certificate-window"
+                type="button"
+                data-certificate-src="content/img/UC-1ae18da4-5e9d-4706-a121-b44e7cb9a1cf.jpg"
+                data-certificate-alt="Udemy certificate for Algorithms and programming logic - The COMPLETE Course"
+                aria-label="Open certificate: Algorithms and programming logic"
+              >
+                <img
+                  class="certificate-art"
+                  src="content/img/UC-1ae18da4-5e9d-4706-a121-b44e7cb9a1cf.jpg"
+                  alt="Udemy certificate for Algorithms and programming logic - The COMPLETE Course"
+                />
+                <img class="window-frame" src="content/img/Window.png" alt="" />
+              </button>
+              <div class="certificate-details">
+                <h3>Algorithms and programming logic</h3>
+                <p>Udemy · Nelio Alves</p>
+                <p>31 hours · Aug 26, 2026</p>
+              </div>
+            </article>
+
+            <article class="certificate-card">
+              <button
+                class="certificate-window"
+                type="button"
+                data-certificate-src="content/img/UC-b296a433-47ee-40b9-b923-3b1753d9bb0b.jpg"
+                data-certificate-alt="Udemy certificate for Build Responsive Real-World Websites with HTML and CSS"
+                aria-label="Open certificate: Build Responsive Real-World Websites with HTML and CSS"
+              >
+                <img
+                  class="certificate-art"
+                  src="content/img/UC-b296a433-47ee-40b9-b923-3b1753d9bb0b.jpg"
+                  alt="Udemy certificate for Build Responsive Real-World Websites with HTML and CSS"
+                />
+                <img class="window-frame" src="content/img/Window.png" alt="" />
+              </button>
+              <div class="certificate-details">
+                <h3>Responsive Websites with HTML &amp; CSS</h3>
+                <p>Udemy · Jonas Schmedtmann</p>
+                <p>37.5 hours · Aug 6, 2026</p>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <dialog class="certificate-dialog" aria-label="Certificate preview">
+        <button
+          class="certificate-close"
+          type="button"
+          aria-label="Close certificate preview"
+        >
+          &times;
+        </button>
+        <img class="certificate-preview" alt="" />
+      </dialog>
+
+      <footer class="site-footer">
+        <img
+          class="footer-rule"
+          src="content/img/line.png"
+          width="4000"
+          height="2000"
+          alt="Decorative line at the bottom of the page"
+        />
+        <p>Matias Aramon · Portfolio</p>
+        <a href="#top">Back to top</a>
+      </footer>
+    </div>
+  </body>
+</html>
